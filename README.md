@@ -2,9 +2,9 @@
 DS 4021 final group project repository - GROUP 1
 
 Model Assignments:
-Penalized Linear Model & SVM - Pavi
-Ensemble Methods - Rebqa
-Neural Network - Yusuf 
+- Pavi: Penalized Linear Model & SVM
+- Rebqa: Ensemble Methods
+- Yusuf: Neural Network 
 
 Research Question: How much do wearable-derived heart signals (such as resting heart rate and heart-rate variability) and self-reported lifestyle factors improve the prediction of heart disease beyond traditional clinical markers, and is this added value consistent across linear, kernel, ensemble, and neural network models?
 

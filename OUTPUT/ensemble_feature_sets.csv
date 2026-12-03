@@ -1,0 +1,9 @@
+Model,Feature set,ROC AUC,Accuracy,F1
+Random Forest,A. Clinical only,0.825,0.752,0.723
+Random Forest,B. Clinical + wearable,0.828,0.751,0.721
+Random Forest,C. Clinical + lifestyle,0.827,0.759,0.728
+Random Forest,D. All features,0.832,0.761,0.732
+Gradient Boosting,A. Clinical only,0.826,0.747,0.72
+Gradient Boosting,B. Clinical + wearable,0.83,0.756,0.732
+Gradient Boosting,C. Clinical + lifestyle,0.837,0.758,0.733
+Gradient Boosting,D. All features,0.837,0.766,0.742
