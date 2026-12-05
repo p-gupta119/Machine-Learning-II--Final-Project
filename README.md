@@ -25,9 +25,9 @@ Unassigned/Excluded: region, income_level (not clinical, wearable, or lifestyle 
 
 # Section 2: Folder Tree
 
-Machine-Learning-II--Final-Project/
+|Machine-Learning-II--Final-Project/
 
-|-- NOTEBOOKS 
+|- NOTEBOOKS 
 
  
 
@@ -43,7 +43,7 @@ Machine-Learning-II--Final-Project/
 
  
 
-|-- OUPUT 
+|- OUPUT 
 
  
 
@@ -79,7 +79,7 @@ Machine-Learning-II--Final-Project/
 
  
 
-|-- data 
+|- data 
 
  
 
@@ -91,7 +91,7 @@ Machine-Learning-II--Final-Project/
 
  
 
-|-- data_subset 
+|- data_subset 
 
  
 
