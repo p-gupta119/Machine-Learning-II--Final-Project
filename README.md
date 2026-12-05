@@ -1,12 +1,22 @@
 # Machine-Learning-II--Final-Project
 DS 4021 final group project repository - GROUP 1
 
-Model Assignments:
-- (Student 1) Pavi: Penalized Linear Model & SVM
-- (Student 2) Rebqa: Ensemble Methods
-- (Student 3) Yusuf: Neural Network 
+**Research Question:** How much do wearable-derived heart signals (such as resting heart rate and heart-rate variability) and self-reported lifestyle factors improve the prediction of heart disease beyond traditional clinical markers, and is this added value consistent across linear, kernel, ensemble, and neural network models?
 
-Research Question: How much do wearable-derived heart signals (such as resting heart rate and heart-rate variability) and self-reported lifestyle factors improve the prediction of heart disease beyond traditional clinical markers, and is this added value consistent across linear, kernel, ensemble, and neural network models?
+
+# Section 1: Software & Platform
+
+Python version: Python 3.12 
+
+
+Packages used: Numpy, pandas, matplotlib, scipy, sklearn 
+
+
+Jupyter notebooks: The group used Google Colab, VSCode, and Cursor to create the Jupyter notebooks. All Jupyter notebooks are in the ‘NOTEBOOKS’ folder of the repository. 
+
+
+Operating system: macOS and Microsoft Windows*
+
 
 Shared setup (all models):
 - Training data: data_subset/development_set.csv (1,600 rows); reporting set: data_subset/reporting_set.csv (400 rows, used only in the final evaluation)
@@ -25,9 +35,9 @@ Unassigned/Excluded: region, income_level (not clinical, wearable, or lifestyle 
 
 # Section 2: Folder Tree
 
-|Machine-Learning-II--Final-Project/
+Machine-Learning-II--Final-Project/
 
-|- NOTEBOOKS 
+|- NOTEBOOKS/ 
 
  
 
@@ -43,7 +53,7 @@ Unassigned/Excluded: region, income_level (not clinical, wearable, or lifestyle 
 
  
 
-|- OUPUT 
+|- OUPUT/ 
 
  
 
@@ -79,7 +89,7 @@ Unassigned/Excluded: region, income_level (not clinical, wearable, or lifestyle 
 
  
 
-|- data 
+|- data/ # original data source
 
  
 
@@ -91,7 +101,7 @@ Unassigned/Excluded: region, income_level (not clinical, wearable, or lifestyle 
 
  
 
-|- data_subset 
+|- data_subset/ # data that was used for the project 
 
  
 
