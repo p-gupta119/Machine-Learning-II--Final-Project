@@ -1,0 +1,9 @@
+model,feature_set,roc_auc_mean,accuracy_mean,balanced_accuracy_mean,f1_mean,precision_mean,recall_mean,roc_auc_sd,accuracy_sd,balanced_accuracy_sd,f1_sd,precision_sd,recall_sd
+Logistic Regression (EN),A: Clinical,0.8356,0.7606,0.7571,0.7323,0.7558,0.7126,0.0172,0.0196,0.0212,0.0298,0.0266,0.0567
+Logistic Regression (EN),B: Clinical + Wearable,0.8392,0.7606,0.7571,0.7321,0.7557,0.7126,0.0152,0.0216,0.0235,0.0324,0.0273,0.0601
+Logistic Regression (EN),C: Clinical + Lifestyle,0.844,0.7725,0.7691,0.7458,0.769,0.7262,0.01,0.0126,0.0146,0.0221,0.0199,0.0504
+Logistic Regression (EN),D: All,0.8458,0.7756,0.7728,0.751,0.7686,0.737,0.0114,0.0135,0.0159,0.0248,0.0214,0.0573
+SVM,A: Clinical,0.8325,0.7619,0.7575,0.7305,0.7646,0.7018,0.0178,0.0179,0.0188,0.0257,0.0316,0.0504
+SVM,B: Clinical + Wearable,0.8378,0.76,0.7558,0.7285,0.7604,0.7018,0.0157,0.0211,0.0235,0.0331,0.0238,0.063
+SVM,C: Clinical + Lifestyle,0.8428,0.7744,0.7702,0.7448,0.7776,0.7167,0.0096,0.0135,0.016,0.0244,0.0172,0.0522
+SVM,D: All,0.8445,0.775,0.7709,0.7457,0.777,0.7194,0.0105,0.0177,0.0207,0.0307,0.0166,0.0621
