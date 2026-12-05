@@ -4,18 +4,33 @@ DS 4021 final group project repository - GROUP 1
 **Research Question:** How much do wearable-derived heart signals (such as resting heart rate and heart-rate variability) and self-reported lifestyle factors improve the prediction of heart disease beyond traditional clinical markers, and is this added value consistent across linear, kernel, ensemble, and neural network models?
 
 
+## Contents of Repository:
+
+'NOTEBOOKS' -- Consists of all the Jupyter notebooks completed by each group member for the individual component of the project and a final reporting-set evaluation notebook
+
+'OUTPUT' -- Consists of all outputs (tables, figures, etc.) generated
+
+'data' -- Consists of the original data we sourced for the project. Contains 100,000 rows of data total.
+
+'data_subset' -- Consists of the data we scaled down and used for our project. Contains 2,000 rows of data total.
+
+'README.md' -- Consists of a summary of our project.
+
+'final_report.pdf' -- Consists of an in-depth discussion of our project.
+
+
 # Section 1: Software & Platform
 
 Python version: Python 3.12 
 
 
-Packages used: Numpy, pandas, matplotlib, scipy, sklearn 
+Packages used: numpy, pandas, matplotlib, scipy, sklearn, torch, scikit-learn (preprocessing and metrics only)
 
 
 Jupyter notebooks: The group used Google Colab, VSCode, and Cursor to create the Jupyter notebooks. All Jupyter notebooks are in the ‘NOTEBOOKS’ folder of the repository. 
 
 
-Operating system: macOS and Microsoft Windows*
+Operating system: macOS and Windows 11 for OS
 
 
 Shared setup (all models):
@@ -25,15 +40,8 @@ Shared setup (all models):
 - Main metric: ROC AUC (also accuracy, F1, confusion matrix)
 - Feature sets: A = clinical, B = clinical + wearable, C = clinical + lifestyle, D = all
 
-Group	Columns
-Clinical (baseline):	age, sex, bmi, diabetes, hypertension, family_history, previous_heart_event, resting_bp, cholesterol, fasting_blood_sugar, max_heart_rate, resting_ecg, exercise_angina, st_depression, st_slope  
 
-Wearable:	avg_resting_hr, hrv_score  
-
-Lifestyle (self-reported):	smoking_status, alcohol_intake, physical_activity, diet_quality, sleep_hours, stress_level
-Unassigned/Excluded: region, income_level (not clinical, wearable, or lifestyle features)
-
-# Section 2: Folder Tree
+# Section 2: Folder Tree *NEED TO ADD FINAL PAPER AND FINAL REPORTING NOTEBOOK
 
 Machine-Learning-II--Final-Project/
 
