@@ -106,3 +106,12 @@ Unassigned/Excluded: region, income_level (not clinical, wearable, or lifestyle 
 |-- README.md 
 
  
+# Section 3: Group Member Responsibilties:
+
+| Group Member | Responsibilities |
+| -------- | -------- |
+| Pavi Gupta  | Student 1- Penalized Linear Model & SVM +README file & final_report.pdf       | 
+| Rebqa Yohannes  | Student 2- Ensemble Methods  +Final reporting set                | 
+| Yusuf Shaikh  | Student 3- Neural Network +Data analysis  | 
+
+ 
