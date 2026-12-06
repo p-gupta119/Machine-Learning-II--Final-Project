@@ -1,0 +1,41 @@
+model,feature_set,fold,inner_cv_auc,C,l1_ratio,gamma,kernel
+Logistic Regression (EN),A: Clinical,1,0.8321954712851365,0.1,0.25,,
+Logistic Regression (EN),A: Clinical,2,0.8368533960765993,0.1,0.0,,
+Logistic Regression (EN),A: Clinical,3,0.8317612380250553,0.1,0.25,,
+Logistic Regression (EN),A: Clinical,4,0.8324367477278312,1.0,0.0,,
+Logistic Regression (EN),A: Clinical,5,0.8253746008351757,0.1,0.0,,
+Logistic Regression (EN),B: Clinical + Wearable,1,0.8360743772520977,0.1,0.0,,
+Logistic Regression (EN),B: Clinical + Wearable,2,0.8411506198636713,0.1,0.0,,
+Logistic Regression (EN),B: Clinical + Wearable,3,0.8324858757062147,0.1,0.0,,
+Logistic Regression (EN),B: Clinical + Wearable,4,0.8350528125767624,0.1,0.0,,
+Logistic Regression (EN),B: Clinical + Wearable,5,0.8295381970031933,0.1,0.0,,
+Logistic Regression (EN),C: Clinical + Lifestyle,1,0.8414283249298513,0.1,0.0,,
+Logistic Regression (EN),C: Clinical + Lifestyle,2,0.8405001751331216,0.1,0.0,,
+Logistic Regression (EN),C: Clinical + Lifestyle,3,0.8390076148366494,0.1,0.0,,
+Logistic Regression (EN),C: Clinical + Lifestyle,4,0.838454925079833,0.1,0.0,,
+Logistic Regression (EN),C: Clinical + Lifestyle,5,0.8353475804470646,0.01,0.0,,
+Logistic Regression (EN),D: All,1,0.8431346060954221,0.1,0.0,,
+Logistic Regression (EN),D: All,2,0.8408432837227539,0.1,0.25,,
+Logistic Regression (EN),D: All,3,0.8378162613608449,0.1,0.0,,
+Logistic Regression (EN),D: All,4,0.8389707688528617,0.1,0.0,,
+Logistic Regression (EN),D: All,5,0.8357774502579218,0.1,0.25,,
+SVM,A: Clinical,1,0.8327105277991116,100.0,,0.0001,rbf
+SVM,A: Clinical,2,0.8370371965815087,1.0,,,linear
+SVM,A: Clinical,3,0.8300540407762222,0.1,,,linear
+SVM,A: Clinical,4,0.8317121100466716,100.0,,0.001,rbf
+SVM,A: Clinical,5,0.8254851387865388,100.0,,0.0001,rbf
+SVM,B: Clinical + Wearable,1,0.8359276803793936,0.01,,,linear
+SVM,B: Clinical + Wearable,2,0.840080955543549,10.0,,0.001,rbf
+SVM,B: Clinical + Wearable,3,0.8333824613117169,0.01,,,linear
+SVM,B: Clinical + Wearable,4,0.8336403831982313,100.0,,0.0001,rbf
+SVM,B: Clinical + Wearable,5,0.8285802014247114,1.0,,,linear
+SVM,C: Clinical + Lifestyle,1,0.8393520523496985,0.1,,,linear
+SVM,C: Clinical + Lifestyle,2,0.8382894876748604,10.0,,0.001,rbf
+SVM,C: Clinical + Lifestyle,3,0.8355440923605993,0.1,,,linear
+SVM,C: Clinical + Lifestyle,4,0.8400024563989191,0.1,,,linear
+SVM,C: Clinical + Lifestyle,5,0.8350773765659543,1.0,,,linear
+SVM,D: All,1,0.8412433506932618,100.0,,0.0001,rbf
+SVM,D: All,2,0.8400083227972459,0.01,,,linear
+SVM,D: All,3,0.8347334807172686,0.01,,,linear
+SVM,D: All,4,0.8401621223286663,0.1,,,linear
+SVM,D: All,5,0.834954556619995,100.0,,0.0001,rbf

@@ -1,0 +1,19 @@
+model,comparison,added group(s),metric,mean Δ,SD Δ,folds improved,corrected t,p-value
+Logistic Regression (EN),B vs A,Wearable,ROC-AUC,0.0037,0.0034,4/5,1.6204,0.1805
+Logistic Regression (EN),B vs A,Wearable,Accuracy,0.0,0.0125,3/5,0.0,1.0
+Logistic Regression (EN),B vs A,Wearable,F1,-0.0001,0.0088,3/5,-0.0242,0.9819
+Logistic Regression (EN),C vs A,Lifestyle,ROC-AUC,0.0084,0.0082,4/5,1.5313,0.2005
+Logistic Regression (EN),C vs A,Lifestyle,Accuracy,0.0119,0.0173,4/5,1.0224,0.3644
+Logistic Regression (EN),C vs A,Lifestyle,F1,0.0136,0.0189,4/5,1.0715,0.3443
+Logistic Regression (EN),D vs A,All,ROC-AUC,0.0102,0.0073,5/5,2.097,0.104
+Logistic Regression (EN),D vs A,All,Accuracy,0.015,0.0092,4/5,2.4259,0.0723
+Logistic Regression (EN),D vs A,All,F1,0.0188,0.0092,5/5,3.036,0.0386
+SVM,B vs A,Wearable,ROC-AUC,0.0053,0.0048,5/5,1.6488,0.1745
+SVM,B vs A,Wearable,Accuracy,-0.0019,0.016,2/5,-0.1744,0.87
+SVM,B vs A,Wearable,F1,-0.0021,0.0186,2/5,-0.1641,0.8776
+SVM,C vs A,Lifestyle,ROC-AUC,0.0103,0.0086,5/5,1.7831,0.1491
+SVM,C vs A,Lifestyle,Accuracy,0.0125,0.0115,4/5,1.6229,0.1799
+SVM,C vs A,Lifestyle,F1,0.0143,0.0108,5/5,1.9747,0.1195
+SVM,D vs A,All,ROC-AUC,0.012,0.0086,5/5,2.0667,0.1076
+SVM,D vs A,All,Accuracy,0.0131,0.0102,5/5,1.914,0.1281
+SVM,D vs A,All,F1,0.0152,0.0099,5/5,2.293,0.0836
