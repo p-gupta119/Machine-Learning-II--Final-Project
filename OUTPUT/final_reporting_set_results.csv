@@ -1,0 +1,2 @@
+ROC AUC,Accuracy,F1,Precision,Sensitivity (recall),Specificity
+0.866,0.782,0.758,0.777,0.739,0.819
