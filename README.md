@@ -21,13 +21,13 @@ DS 4021 final group project repository - GROUP 1
 
 # Section 1: Software & Platform
 
-Python version: Python 3.12 
+Python version: Python 3.12 (Pavi), 3.11.9 (Yusuf), and 3.14 (Rebqa)
 
 
-Packages used: numpy, pandas, matplotlib, scipy, sklearn, torch, scikit-learn (preprocessing and metrics only)
+Packages used: numpy, pandas, matplotlib, scipy, sklearn, torch, scikit-learn (preprocessing and metrics, pipelines, GridSearchCV, Random Forest, Gradient Boosting, metrics)
 
 
-Jupyter notebooks: The group used Google Colab, VSCode, and Cursor to create the Jupyter notebooks. All Jupyter notebooks are in the ‘NOTEBOOKS’ folder of the repository. 
+Jupyter notebooks: The group used Google Colab and VSCode to create the Jupyter notebooks. All Jupyter notebooks are in the ‘NOTEBOOKS’ folder of the repository. 
 
 
 Operating system: macOS and Windows 11 for OS
@@ -41,13 +41,21 @@ Shared setup (all models):
 - Feature sets: A = clinical, B = clinical + wearable, C = clinical + lifestyle, D = all
 
 
-# Section 2: Folder Tree *NEED TO ADD FINAL PAPER AND FINAL REPORTING NOTEBOOK
+# Section 2: Folder Tree
 
 Machine-Learning-II--Final-Project/
 
 |- NOTEBOOKS/ 
 
  
+
+|         |-- Exploratory_Data_Analysis_Yusuf.ipybm
+
+
+
+|         |-- Final_Reporting_Set_Eval.ipynb
+
+
 
 |         |-- NeuralNetworkYusuf.ipynb 
 
@@ -95,9 +103,17 @@ Machine-Learning-II--Final-Project/
 
 |        |-- nn_best_per_feature_set.csv 
 
+
+
+|        |-- final_cv_model_comparison.csv
+
+
+
+|        |-- final_reporting_set_results.csv
+
  
 
-|- data/ # original data source
+|- Data/
 
  
 
@@ -109,7 +125,7 @@ Machine-Learning-II--Final-Project/
 
  
 
-|- data_subset/ # data that was used for the project 
+|- data_subset/
 
  
 
@@ -123,13 +139,17 @@ Machine-Learning-II--Final-Project/
 
 |-- README.md 
 
+
+
+|-- final_report.pdf
+
  
 # Section 3: Group Member Responsibilties:
 
 | Group Member | Responsibilities |
 | -------- | -------- |
-| Pavi Gupta  | Student 1- Penalized Linear Model & SVM +README file & final_report.pdf       | 
-| Rebqa Yohannes  | Student 2- Ensemble Methods  +Final reporting set                | 
-| Yusuf Shaikh  | Student 3- Neural Network +Data analysis  | 
+| Pavi Gupta  | Student 1- Penalized Linear Model & SVM + README file & final_report.pdf       | 
+| Rebqa Yohannes  | Student 2- Ensemble Methods  + Final reporting set                | 
+| Yusuf Shaikh  | Student 3- Neural Network + Exploratory data analysis  | 
 
  
